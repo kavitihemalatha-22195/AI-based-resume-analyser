@@ -1,50 +1,92 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart Calculator</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PDF.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 </head>
 <body>
 
-  <div class="calculator">
-    <h2>Smart Calculator</h2>
+    <header>
+        <h1>🤖 AI Resume Analyzer</h1>
+        <p>Analyze your resume and improve your career opportunities</p>
+    </header>
 
-    <div class="display">
-      <div id="history"></div>
-      <input type="text" id="result" value="0" readonly>
-    </div>
+    <main class="container">
 
-    <div class="buttons">
-      <button class="special" onclick="clearDisplay()">AC</button>
-      <button class="special" onclick="deleteLast()">DEL</button>
-      <button class="special" onclick="append('%')">%</button>
-      <button class="operator" onclick="append('/')">÷</button>
+        <section class="card">
+            <h2>📄 Upload Your Resume</h2>
+            <p>Upload your resume in PDF or TXT format.</p>
 
-      <button onclick="append('7')">7</button>
-      <button onclick="append('8')">8</button>
-      <button onclick="append('9')">9</button>
-      <button class="operator" onclick="append('*')">×</button>
+            <input type="file" id="resumeFile" accept=".pdf,.txt">
+            <label for="resumeFile" class="upload-btn">
+                Choose Resume
+            </label>
+            <p id="fileName">No file selected</p>
+        </section>
 
-      <button onclick="append('4')">4</button>
-      <button onclick="append('5')">5</button>
-      <button onclick="append('6')">6</button>
-      <button class="operator" onclick="append('-')">−</button>
+        <section class="card">
+            <h2>💼 Job Description</h2>
+            <p>Paste the job description below.</p>
 
-      <button onclick="append('1')">1</button>
-      <button onclick="append('2')">2</button>
-      <button onclick="append('3')">3</button>
-      <button class="operator" onclick="append('+')">+</button>
+            <textarea
+                id="jobDescription"
+                placeholder="Paste job description here..."
+                rows="7"
+            ></textarea>
 
-      <button onclick="append('00')">00</button>
-      <button onclick="append('0')">0</button>
-      <button onclick="append('.')">.</button>
-      <button class="equal" onclick="calculate()">=</button>
-    </div>
-  </div>
+            <button id="analyzeBtn">Analyze Resume 🚀</button>
+        </section>
 
-  <script src="script.js"></script>
+        <section class="results" id="results">
+            <h2>📊 Resume Analysis Results</h2>
+
+            <div class="score-box">
+                <div class="score-circle">
+                    <span id="score">0%</span>
+                </div>
+                <h3>Resume Match Score</h3>
+                <p id="scoreMessage">Upload your resume to begin.</p>
+            </div>
+
+            <div class="result-grid">
+                <div class="result-card">
+                    <h3>✅ Matched Skills</h3>
+                    <div id="matchedSkills">No results yet</div>
+                </div>
+
+                <div class="result-card">
+                    <h3>❌ Missing Skills</h3>
+                    <div id="missingSkills">No results yet</div>
+                </div>
+            </div>
+
+            <div class="result-card suggestions">
+                <h3>💡 Resume Improvement Suggestions</h3>
+                <ul id="suggestions">
+                    <li>Upload your resume to get suggestions.</li>
+                </ul>
+            </div>
+
+            <div class="result-card">
+                <h3>📝 Extracted Resume Text</h3>
+                <pre id="resumeText">No resume uploaded.</pre>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
+
