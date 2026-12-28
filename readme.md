@@ -1,25 +1,23 @@
-🧮 Smart Calculator
+🤖 AI-Based Resume Analyzer
 
-A modern, responsive, and user-friendly calculator built using HTML, CSS, and JavaScript. This project performs basic mathematical calculations with a clean and attractive user interface.
+An AI-Based Resume Analyzer is a web application developed using HTML, CSS, and JavaScript. It helps users analyze their resumes, identify important skills, check keywords, and evaluate how well their resume matches a particular job description.
 
 🚀 Features
-➕ Addition
-➖ Subtraction
-✖️ Multiplication
-➗ Division
-📊 Percentage calculation
-🔄 Clear All (AC) button
-⌫ Delete (DEL) button
-⌨️ Keyboard support
-📱 Responsive user interface
-🎨 Modern dark-themed design
+📄 Upload resume in PDF format.
+🔍 Analyze resume content.
+🎯 Extract important skills and keywords.
+💼 Compare resume with job descriptions.
+📊 Display resume analysis results.
+💡 Provide suggestions for resume improvement.
+🎨 Modern and user-friendly interface.
+📱 Responsive design.
 🛠️ Technologies Used
-HTML5 – Structure of the calculator.
-CSS3 – Styling, layout, and visual effects.
-JavaScript – Calculator functionality and operations.
+HTML5 – Structure of the application.
+CSS3 – Styling and responsive design.
+JavaScript – Resume processing and analysis functionality.
 📂 Project Structure
 text
-Smart-Calculator/
+AI-Resume-Analyzer/
 │
 ├── index.html
 ├── style.css
@@ -29,31 +27,27 @@ Smart-Calculator/
 💻 How to Run
 Clone this repository:
 bash
-git clone https://github.com/your-username/Smart-Calculator.git
+git clone https://github.com/your-username/AI-Resume-Analyzer.git
 
 Open the project folder.
-Open index.html in your web browser.
-Start calculating!
-⌨️ Keyboard Shortcuts
-Key	Function
-0–9	Enter numbers
-+	Addition
--	Subtraction
-*	Multiplication
-/	Division
-Enter	Calculate result
-Backspace	Delete last character
-Escape	Clear calculator
+Open index.html in your browser.
+Upload your resume and start analyzing.
 🎯 Project Objective
 
-The main objective of this project is to develop an interactive calculator using frontend web technologies while improving practical knowledge of HTML, CSS, JavaScript, event handling, and responsive web design.
+The main objective of this project is to help job seekers improve their resumes by identifying relevant skills, keywords, and areas for improvement. It also provides an opportunity to learn frontend web development and JavaScript-based document processing.
 
+🌟 Future Enhancements
+Integration with AI APIs for intelligent resume analysis.
+Resume ATS score calculation.
+Job recommendation system.
+Resume improvement suggestions.
+Support for multiple resume formats.
 👨‍💻 Author
 
 Your Name
 
 ⭐ Support
 
-If you like this project, give this repository a star ⭐ on GitHub!
+If you like this project, don't forget to give this repository a star ⭐ on GitHub!
 
 Made with ❤️ using HTML, CSS & JavaScript.
